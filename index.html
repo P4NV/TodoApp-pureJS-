@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header-container" >
+        <nav class="nav-container">
+            <button>
+                <a href="">Home</a>
+            </button>
+            <button>
+                <a href="">Calendar</a>
+            </button>
+            <button>
+                <a href="">Folders</a>
+            </button>
+        </nav>
+        <div class="profile-section">
+            <div class="profile">
+
+            </div>
+        </div>
+        <video src="video/house-bridge.mp4" autoplay muted loop />
+    </header>
+    <main>
+
+        <div class="content-container">
+            <div class="task-container"> 
+                <div class="main-task-container">
+                    <div class="form-section">
+                        <h2>[ + NEW TASK ]</h2>
+                        
+                        <form id="taskForm">
+                            <div class="form-group">
+                                <label>[ Title ]</label>
+                                <input type="text" id="title" required placeholder="Enter task title...">
+                            </div>
+
+                            <div class="form-group">
+                                <label>[ Description ]</label>
+                                <textarea id="description" required placeholder="Enter task description..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>[ Deadline ] (optional)</label>
+                                <input type="datetime-local" id="deadline">
+                            </div>
+
+                            <button type="submit" class="btn-create">Create Task</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="overview-container" id="overviewContainer">
+
+                <h3>[ TASK OVERVIEW ]</h3>
+                        <div id="taskList">
+                            <div class="empty-state">
+                                <div class="empty-state-icon">[ _ ]</div>
+                                <div>No tasks yet. Create one above!</div>
+                            </div>
+                        </div>
+                    </div>
+
+            </div>
+            <div class="">
+
+            </div>   
+        </div>
+
+    </main>
+</body>
+<footer>
+
+</footer>
+<script src="script.js"></script>
+</html>
