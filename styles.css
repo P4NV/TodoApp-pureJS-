@@ -78,7 +78,6 @@
 
 }
 .overview-container {
-
     width: 60%;
     height: 450px;
 
@@ -163,9 +162,9 @@ textarea {
 }
 
 .overview-container h3 {
-    color: #00d9ff;
+    color: #000000;
     margin-bottom: 20px;
-    font-size: 20px;
+    font-size: 1.4em;
     text-transform: uppercase;
 }
 
@@ -185,28 +184,38 @@ textarea {
 
 /* Task Cards */
 .task-card {
+    max-width: 100%;
+    max-height: 50px;
     background: #0f3460;
     border: 3px solid #1a1a2e;
     margin-bottom: 12px;
     cursor: pointer;
-    transition: all 0.2s;
+    transition: all 0.2s ease-out;
     position: relative;
+}
+#taskList {
+    overflow-x:visible ;
+    max-width: 50%;
+    gap: 12px;
 }
 
 .task-card:hover {
-    border-color: #00d9ff;
-    transform: translateX(4px);
+    
 }
 
 .task-card.expanded {
-    border-color: #e94560;
+    height: 50px;
+    width: 200%;
+    border: none;
 }
 
 .task-header {
     padding: 12px 16px;
     display: flex;
-    justify-content: space-between;
+    justify-content: start;
     align-items: center;
+    min-width: 100%;
+    transition: all 0.2s ease-out;
 }
 
 .task-title {
@@ -230,14 +239,41 @@ textarea {
 
 /* Expanded Content */
 .task-details {
-    max-height: 0;
+    background-color: black;
+    max-height: 0px;
+    height: 150px;
     overflow: hidden;
-    transition: max-height 0.3s ease-out;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: all 0.3s ease-out;
 }
 
 .task-card.expanded .task-details {
-    max-height: 500px;
+    max-height: 800px;
+    visibility: visible;
+    animation-name: expandTask;
+    animation-duration: 1.5s;
+    animation-delay: 0.2s;
+    animation-fill-mode: forwards;
 }
+
+@keyframes expandTask {
+    from {
+        max-height: 0px;
+    }
+    to {
+        max-height: 800px;
+    }
+}
+
+.task-card.expanded .task-header{
+    background-color: black;
+    border: 3px solid #1a1a2e;
+    min-width: 200%;
+    transform-origin: left;
+    transition: all 0.3s ease-out;
+}
+
 
 .task-content {
     padding: 0 16px 16px 16px;
