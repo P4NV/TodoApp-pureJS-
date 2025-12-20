@@ -160,7 +160,7 @@ textarea {
 }
 
 .overview-container h3 {
-    color: #000000;
+    color: #ffffff;
     margin-bottom: 20px;
     font-size: 1.4em;
     text-transform: uppercase;
@@ -238,7 +238,7 @@ textarea {
 .task-details {
     background-color: black;
     max-height: 0px;
-    height: 150px;
+    height: auto;
     overflow: hidden;
     transform: translateX(100%);
     visibility: hidden;
